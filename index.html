@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<!-- The public preloved shop. Published by the Shelfiehaus app ("Publish shop") to a PUBLIC repo, together with
+     shop.js, catalog.json and the item photos. It only ever holds items chosen for sale: no locations, no private data.
+     Scripts only from this site; the only data it reads is catalog.json next to it. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>rak kadua</title>
+<meta name="description" content="21 barang preloved. Pilih, masukkan keranjang, pesan lewat WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="rak kadua">
+<meta property="og:description" content="21 barang preloved. Pilih, masukkan keranjang, pesan lewat WhatsApp.">
+<meta property="og:image" content="https://juwitaw.github.io/rak-kedua/img/851055a0-d583-4557-aa7a-0ecf97bf0edf.jpg?v=5187c7a5">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:,">
+<style>
+:root {
+  --bg: #f6f7f9; --surface: #fff; --tile: #eef0f3; --line: #e6e9ee; --fg: #1d2330; --muted: #8b93a3; --text-2: #556070;
+  --accent: #e8590c; --accent-2: #c94a06; --accent-soft: #fff1e8; --good: #1f9d6b; --sold: #9aa3b2;
+  --r: 14px; --shadow: 0 1px 2px rgb(16 24 40 / .06), 0 4px 16px rgb(16 24 40 / .06);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--fg); -webkit-font-smoothing: antialiased; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+img { display: block; max-width: 100%; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+
+/* header */
+header { position: sticky; top: 0; z-index: 10; background: rgb(255 255 255 / .94); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; align-items: center; gap: 12px; height: 60px; }
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; flex: 1; }
+.brand .logo { width: 34px; height: 34px; border-radius: 10px; background: var(--accent); color: #fff; display: grid; place-items: center; font-weight: 700; flex: none; }
+.brand h1 { font-size: 16px; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brand small { display: block; color: var(--muted); font-size: 11px; font-weight: 400; }
+.cart-btn { position: relative; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border: 0; border-radius: 999px; background: var(--fg); color: #fff; font-weight: 600; }
+.cart-btn .n { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 11px; display: inline-grid; place-items: center; }
+.cart-btn .n[hidden] { display: none; }
+svg.i { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+/* intro, search and filters */
+.intro { padding: 22px 0 6px; }
+.intro h2 { margin: 0 0 4px; font-size: 22px; }
+.intro p { margin: 0; color: var(--text-2); }
+.tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; padding: 14px 0 8px; }
+.search { flex: 1 1 240px; display: flex; align-items: center; gap: 8px; height: 42px; padding: 0 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+.search input { border: 0; outline: 0; background: none; flex: 1; min-width: 0; color: var(--fg); }
+.search:focus-within { border-color: var(--accent); }
+.chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+.chip { flex: none; height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--text-2); font-weight: 500; }
+.chip[aria-pressed="true"] { background: var(--fg); border-color: var(--fg); color: #fff; }
+.count { color: var(--muted); font-size: 12px; padding: 4px 0 10px; }
+
+/* product grid */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; padding-bottom: 120px; }
+@media (max-width: 520px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } }
+.card { background: var(--surface); border-radius: var(--r); overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; min-width: 0; }
+.card .ph { position: relative; aspect-ratio: 4 / 5; background: var(--tile); border: 0; padding: 0; width: 100%; }
+.card .ph img { width: 100%; height: 100%; object-fit: cover; }
+.card .ph .more { position: absolute; right: 8px; bottom: 8px; font-size: 11px; padding: 2px 8px; border-radius: 999px; background: rgb(0 0 0 / .55); color: #fff; }
+.badge { position: absolute; left: 8px; top: 8px; font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 999px; background: #fff; color: var(--fg); box-shadow: var(--shadow); }
+.badge.new { background: var(--good); color: #fff; }
+.card .body { padding: 10px 12px 12px; display: grid; gap: 4px; flex: 1; align-content: start; }
+.card .name { font-weight: 500; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.6em; background: none; border: 0; padding: 0; text-align: left; }
+.card .price { font-weight: 700; font-size: 15px; }
+.card .meta { color: var(--muted); font-size: 12px; }
+.card .add { margin: 0 12px 12px; height: 38px; border-radius: 10px; border: 1px solid var(--accent); background: var(--surface); color: var(--accent); font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.card .add[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.card.sold { opacity: .6; }
+.card.sold .ph img { filter: grayscale(1); }
+.card.sold .add { border-color: var(--line); color: var(--sold); cursor: default; }
+.empty { text-align: center; color: var(--muted); padding: 60px 16px; grid-column: 1 / -1; }
+
+/* sticky checkout bar on phones */
+.bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9; padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); background: var(--surface); border-top: 1px solid var(--line); display: flex; align-items: center; gap: 12px; }
+.bar[hidden] { display: none; }
+.bar .sum { flex: 1; min-width: 0; }
+.bar .sum b { display: block; font-size: 16px; }
+.bar .sum span { color: var(--muted); font-size: 12px; }
+.btn { height: 44px; padding: 0 18px; border-radius: 12px; border: 0; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+.btn.wa { background: #1fa855; color: #fff; }
+.btn.wa:hover { background: #178a45; }
+.btn.ghost { background: var(--tile); color: var(--fg); }
+.btn[disabled] { opacity: .5; cursor: default; }
+
+/* dialogs: product detail and cart */
+dialog { border: 0; padding: 0; border-radius: 18px; background: var(--surface); color: var(--fg); width: min(860px, calc(100vw - 24px)); max-height: calc(100vh - 24px); box-shadow: 0 20px 60px rgb(0 0 0 / .25); }
+dialog::backdrop { background: rgb(16 20 30 / .5); }
+.dlg-x { position: absolute; right: 10px; top: 10px; z-index: 2; width: 36px; height: 36px; border-radius: 999px; border: 0; background: rgb(255 255 255 / .92); box-shadow: var(--shadow); display: grid; place-items: center; }
+.pd { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+@media (max-width: 720px) { .pd { grid-template-columns: minmax(0, 1fr); } }
+.pd .gal { background: var(--tile); display: grid; gap: 8px; padding: 0 0 8px; }
+.pd .big { aspect-ratio: 1 / 1; display: grid; place-items: center; overflow: hidden; }
+.pd .big img { width: 100%; height: 100%; object-fit: contain; }
+.pd .thumbs { display: flex; gap: 8px; padding: 0 8px; overflow-x: auto; }
+.pd .thumbs button { width: 58px; height: 58px; flex: none; padding: 0; border: 2px solid transparent; border-radius: 10px; overflow: hidden; background: #fff; }
+.pd .thumbs button[aria-pressed="true"] { border-color: var(--accent); }
+.pd .thumbs img { width: 100%; height: 100%; object-fit: cover; }
+.pd .info { padding: 22px; display: grid; gap: 12px; align-content: start; }
+.pd h3 { margin: 0; font-size: 19px; line-height: 1.3; padding-right: 30px; }
+.pd .price { font-size: 22px; font-weight: 700; }
+.pd .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+.pd .tag { font-size: 12px; padding: 3px 10px; border-radius: 999px; background: var(--tile); color: var(--text-2); }
+.pd .tag.cond { background: var(--accent-soft); color: var(--accent-2); }
+.pd .desc { color: var(--text-2); white-space: pre-line; overflow-wrap: anywhere; }
+.pd .actions { display: grid; gap: 8px; }
+.btn.primary { background: var(--accent); color: #fff; }
+.btn.primary[aria-pressed="true"] { background: var(--fg); }
+
+.cart { width: min(480px, calc(100vw - 24px)); }
+.cart .in { padding: 20px; display: grid; gap: 14px; }
+.cart h3 { margin: 0; font-size: 18px; }
+.lines { display: grid; gap: 10px; max-height: 42vh; overflow: auto; }
+.line { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 10px; align-items: center; }
+.line img, .line .noimg { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; background: var(--tile); }
+.line b { display: block; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.line span { color: var(--text-2); font-size: 13px; }
+.line .rm { border: 0; background: none; color: var(--muted); width: 34px; height: 34px; border-radius: 999px; display: grid; place-items: center; }
+.line .rm:hover { background: var(--tile); color: #d33; }
+.total { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--line); padding-top: 12px; }
+.total b { font-size: 18px; }
+.cart label { display: grid; gap: 4px; font-size: 12px; color: var(--text-2); }
+.cart input, .cart textarea { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; background: var(--surface); outline: 0; resize: vertical; }
+.cart input:focus, .cart textarea:focus { border-color: var(--accent); }
+.hint { color: var(--muted); font-size: 12px; margin: 0; }
+footer { color: var(--muted); font-size: 12px; text-align: center; padding: 0 16px 100px; }
+.toast { position: fixed; left: 50%; bottom: 84px; transform: translateX(-50%); background: var(--fg); color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 13px; z-index: 30; pointer-events: none; opacity: 0; transition: opacity .2s; }
+.toast.on { opacity: 1; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><span class="logo" aria-hidden="true">P</span><h1 id="title">Preloved<small id="subtitle"></small></h1></div>
+  <button class="cart-btn" id="cartBtn" aria-label="Keranjang"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a1.5 1.5 0 0 0 1.5 1.1h8.8a1.5 1.5 0 0 0 1.5-1.2L21 7H6"/></svg>Keranjang <span class="n" id="cartN" hidden>0</span></button>
+</div></header>
+<main class="wrap">
+  <section class="intro"><h2 id="heading">Barang preloved</h2><p id="lede">Pilih barang, masukkan ke keranjang, lalu pesan lewat WhatsApp.</p></section>
+  <div class="tools">
+    <label class="search"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Cari barang…" aria-label="Cari barang" autocomplete="off"></label>
+    <div class="chips" id="chips" role="group" aria-label="Katalog"></div>
+  </div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"><div class="empty">Memuat katalog…</div></div>
+</main>
+<footer id="foot"></footer>
+<div class="bar" id="bar" hidden><div class="sum"><b id="barTotal"></b><span id="barN"></span></div><button class="btn wa" id="barGo">Lihat keranjang</button></div>
+<dialog id="pd"></dialog>
+<dialog id="cart" class="cart"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,261 @@
+{
+ "title": "rak kadua",
+ "whatsapp": "6285692007718",
+ "currency": "IDR",
+ "updated_at": "2026-12-17T09:21:18.288Z",
+ "catalogs": [],
+ "items": [
+  {
+   "id": "851055a0-d583-4557-aa7a-0ecf97bf0edf",
+   "name": "Botol Minum Voova 500ml",
+   "category": "Other",
+   "condition": "New",
+   "notes": "",
+   "price": 10000,
+   "sold": false,
+   "photos": [
+    "img/851055a0-d583-4557-aa7a-0ecf97bf0edf.jpg?v=5187c7a5"
+   ]
+  },
+  {
+   "id": "45b4d441-d5d3-4b34-83eb-c50ad07bd161",
+   "name": "Gelas Keramik Handmade",
+   "category": "Other",
+   "condition": "Good",
+   "notes": "",
+   "price": 15000,
+   "sold": false,
+   "photos": [
+    "img/45b4d441-d5d3-4b34-83eb-c50ad07bd161.jpg?v=6bb26244"
+   ]
+  },
+  {
+   "id": "f5e1ab4d-216f-463e-b2e2-9f4de5eaec36",
+   "name": "Botol Minum Nuby 270ml",
+   "category": "Baby",
+   "condition": "Good",
+   "notes": "",
+   "price": 30000,
+   "sold": false,
+   "photos": [
+    "img/f5e1ab4d-216f-463e-b2e2-9f4de5eaec36.jpg?v=92783aed"
+   ]
+  },
+  {
+   "id": "43ea2ac7-6272-4eed-977d-7d937f029ed3",
+   "name": "Si Pemburu Monster (Haru Kids)",
+   "category": "Books",
+   "condition": "Good",
+   "notes": "",
+   "price": 60000,
+   "sold": false,
+   "photos": [
+    "img/43ea2ac7-6272-4eed-977d-7d937f029ed3.jpg?v=109d4216"
+   ]
+  },
+  {
+   "id": "5c096471-02e0-4539-9bdc-d4ef5a6a92de",
+   "name": "10, 9, 8... Owls Up Late!",
+   "category": "Books",
+   "condition": "New",
+   "notes": "",
+   "price": 40000,
+   "sold": false,
+   "photos": [
+    "img/5c096471-02e0-4539-9bdc-d4ef5a6a92de.jpg?v=c8809cdd"
+   ]
+  },
+  {
+   "id": "fa63f040-9b41-46ce-8373-2aa063217e64",
+   "name": "Rumah Kucing - Yen Chih-Hao (Haru Kids)",
+   "category": "Books",
+   "condition": "Fair",
+   "notes": "Bottom corner damaged",
+   "price": 60000,
+   "sold": false,
+   "photos": [
+    "img/fa63f040-9b41-46ce-8373-2aa063217e64.jpg?v=95b95200"
+   ]
+  },
+  {
+   "id": "8e1cde61-c9fe-40ed-9941-d2b46be6f76d",
+   "name": "When Daddy Works from Home - Paul Schofield",
+   "category": "Books",
+   "condition": "Fair",
+   "notes": "Worn spine",
+   "price": 80000,
+   "sold": false,
+   "photos": [
+    "img/8e1cde61-c9fe-40ed-9941-d2b46be6f76d.jpg?v=0c8a528d"
+   ]
+  },
+  {
+   "id": "f53145f6-a768-460a-8447-5bac0797f33e",
+   "name": "Zenitendo 1 - Reiko Hiroshima",
+   "category": "Books",
+   "condition": "Good",
+   "notes": "",
+   "price": 30000,
+   "sold": false,
+   "photos": [
+    "img/f53145f6-a768-460a-8447-5bac0797f33e.jpg?v=055a4bf1"
+   ]
+  },
+  {
+   "id": "f499b9c4-cc35-485b-b757-733e4870b32d",
+   "name": "Zenitendo 2 - Reiko Hiroshima",
+   "category": "Books",
+   "condition": "Good",
+   "notes": "",
+   "price": 30000,
+   "sold": false,
+   "photos": [
+    "img/f499b9c4-cc35-485b-b757-733e4870b32d.jpg?v=b6fc3250"
+   ]
+  },
+  {
+   "id": "da299bae-d835-4e9d-ae23-3b17e249af97",
+   "name": "Zenitendo 3 - Reiko Hiroshima",
+   "category": "Books",
+   "condition": "Good",
+   "notes": "",
+   "price": 30000,
+   "sold": false,
+   "photos": [
+    "img/da299bae-d835-4e9d-ae23-3b17e249af97.jpg?v=193cefe5"
+   ]
+  },
+  {
+   "id": "4d6acf35-2ed1-4759-9a44-16cf39d45055",
+   "name": "Zenitendo 4 - Reiko Hiroshima",
+   "category": "Books",
+   "condition": "Good",
+   "notes": "",
+   "price": 30000,
+   "sold": false,
+   "photos": [
+    "img/4d6acf35-2ed1-4759-9a44-16cf39d45055.jpg?v=5d1f82b9"
+   ]
+  },
+  {
+   "id": "852e2f57-4e85-479e-9ab2-776bc0de88aa",
+   "name": "Zenitendo 5 - Reiko Hiroshima",
+   "category": "Books",
+   "condition": "Good",
+   "notes": "",
+   "price": 30000,
+   "sold": false,
+   "photos": [
+    "img/852e2f57-4e85-479e-9ab2-776bc0de88aa.jpg?v=a064b255"
+   ]
+  },
+  {
+   "id": "150ac65c-6ffd-4dea-8934-2c992a60199c",
+   "name": "Zenitendo 6 - Reiko Hiroshima",
+   "category": "Books",
+   "condition": "Good",
+   "notes": "",
+   "price": 30000,
+   "sold": false,
+   "photos": [
+    "img/150ac65c-6ffd-4dea-8934-2c992a60199c.jpg?v=e01df035"
+   ]
+  },
+  {
+   "id": "1351a525-35a3-4464-8b2d-c04aedc00645",
+   "name": "The Alpha Girl's Guide - Henry Manampiring",
+   "category": "Books",
+   "condition": "Fair",
+   "notes": "Yellowed pages",
+   "price": 20000,
+   "sold": false,
+   "photos": [
+    "img/1351a525-35a3-4464-8b2d-c04aedc00645.jpg?v=3da0e3e2"
+   ]
+  },
+  {
+   "id": "e9129c46-c3e2-4de8-b24f-08e28678a281",
+   "name": "Calm - Fearne Cotton",
+   "category": "Books",
+   "condition": "Fair",
+   "notes": "Yellowed page edges",
+   "price": 50000,
+   "sold": false,
+   "photos": [
+    "img/e9129c46-c3e2-4de8-b24f-08e28678a281.jpg?v=fa4b4521"
+   ]
+  },
+  {
+   "id": "c4e8ad94-e466-4dbf-828c-62135bf5dae7",
+   "name": "What's That Sound? Instruments (sound book)",
+   "category": "Books",
+   "condition": "Fair",
+   "notes": "Sound not working",
+   "price": 20000,
+   "sold": false,
+   "photos": [
+    "img/c4e8ad94-e466-4dbf-828c-62135bf5dae7.jpg?v=63b87a56"
+   ]
+  },
+  {
+   "id": "a142dea7-2d27-46e6-b5ab-ff2bf0f9a688",
+   "name": "How to Be a Productivity Ninja - Graham Allcott",
+   "category": "Books",
+   "condition": "New",
+   "notes": "",
+   "price": 70000,
+   "sold": false,
+   "photos": [
+    "img/a142dea7-2d27-46e6-b5ab-ff2bf0f9a688.jpg?v=ca00eea1"
+   ]
+  },
+  {
+   "id": "35615a03-8cfc-41ec-8933-27ebc061b720",
+   "name": "How to Be a Study Ninja - Graham Allcott",
+   "category": "Books",
+   "condition": "New",
+   "notes": "",
+   "price": 70000,
+   "sold": false,
+   "photos": [
+    "img/35615a03-8cfc-41ec-8933-27ebc061b720.jpg?v=133cb682"
+   ]
+  },
+  {
+   "id": "be000bbd-b887-482f-ae86-cbf5209d9741",
+   "name": "The Brink of Being - Julia Bueno",
+   "category": "Books",
+   "condition": "New",
+   "notes": "",
+   "price": 70000,
+   "sold": false,
+   "photos": [
+    "img/be000bbd-b887-482f-ae86-cbf5209d9741.jpg?v=ad587a99"
+   ]
+  },
+  {
+   "id": "06a0864b-b815-4761-80c4-fced008f87ba",
+   "name": "Flat Shoes Serlium Beige",
+   "category": "Clothes",
+   "condition": "Good",
+   "notes": "Size 40",
+   "price": 100000,
+   "sold": false,
+   "photos": [
+    "img/06a0864b-b815-4761-80c4-fced008f87ba.jpg?v=6e0e9acc"
+   ]
+  },
+  {
+   "id": "f6bbdce1-49e6-48b7-909c-7915a834a889",
+   "name": "Tunik Renda Beige Kalasiris",
+   "category": "Clothes",
+   "condition": "Good",
+   "notes": "Size XXXL",
+   "price": 80000,
+   "sold": false,
+   "photos": [
+    "img/f6bbdce1-49e6-48b7-909c-7915a834a889.jpg?v=ec19d833"
+   ]
+  }
+ ]
+}
