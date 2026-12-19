@@ -2,259 +2,579 @@
  "title": "rak kedua",
  "whatsapp": "6285692007718",
  "currency": "IDR",
- "updated_at": "2026-12-17T09:53:06.895Z",
- "catalogs": [],
+ "lang": "id",
+ "updated_at": "2026-12-19T13:44:55.157Z",
+ "catalogs": [
+  {
+   "slug": "rak-kedua",
+   "name": "Rak Kedua",
+   "shop": true,
+   "lang": "id",
+   "show": {
+    "price": true,
+    "condition": true,
+    "category": false,
+    "notes": false,
+    "attrs": true
+   },
+   "ids": [
+    "851055a0-d583-4557-aa7a-0ecf97bf0edf",
+    "45b4d441-d5d3-4b34-83eb-c50ad07bd161",
+    "f5e1ab4d-216f-463e-b2e2-9f4de5eaec36",
+    "43ea2ac7-6272-4eed-977d-7d937f029ed3",
+    "5c096471-02e0-4539-9bdc-d4ef5a6a92de",
+    "fa63f040-9b41-46ce-8373-2aa063217e64",
+    "34e19652-acb3-453c-a594-1d02aef8c4e1",
+    "aa189308-e018-4bb2-bee2-f0983e16a607",
+    "872086a4-7db7-4169-a03c-f6ea411825e1",
+    "8e1cde61-c9fe-40ed-9941-d2b46be6f76d",
+    "9a69e154-9f81-4058-aff6-b65504b04429",
+    "459e8168-991a-47d7-8d90-916f94959e97",
+    "f53145f6-a768-460a-8447-5bac0797f33e",
+    "f499b9c4-cc35-485b-b757-733e4870b32d",
+    "da299bae-d835-4e9d-ae23-3b17e249af97",
+    "4d6acf35-2ed1-4759-9a44-16cf39d45055",
+    "852e2f57-4e85-479e-9ab2-776bc0de88aa",
+    "150ac65c-6ffd-4dea-8934-2c992a60199c",
+    "1351a525-35a3-4464-8b2d-c04aedc00645",
+    "e9129c46-c3e2-4de8-b24f-08e28678a281",
+    "c4e8ad94-e466-4dbf-828c-62135bf5dae7",
+    "a142dea7-2d27-46e6-b5ab-ff2bf0f9a688",
+    "35615a03-8cfc-41ec-8933-27ebc061b720",
+    "be000bbd-b887-482f-ae86-cbf5209d9741",
+    "06a0864b-b815-4761-80c4-fced008f87ba",
+    "f6bbdce1-49e6-48b7-909c-7915a834a889",
+    "4ceb0ba0-5e66-41fa-91c4-1ad20b052282",
+    "87eb7168-b1ab-4953-b310-664454ec4780",
+    "021cd364-a0f8-49e2-b82b-a8398f2136c1"
+   ]
+  }
+ ],
  "items": [
   {
    "id": "851055a0-d583-4557-aa7a-0ecf97bf0edf",
    "name": "Botol Minum Voova 500ml",
-   "category": "Other",
+   "category": "",
    "condition": "New",
    "notes": "",
+   "attrs": [],
    "price": 10000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/851055a0-d583-4557-aa7a-0ecf97bf0edf.jpg?v=5187c7a5"
+    "img/851055a0-d583-4557-aa7a-0ecf97bf0edf.jpg?v=ac899114"
    ]
   },
   {
    "id": "45b4d441-d5d3-4b34-83eb-c50ad07bd161",
    "name": "Gelas Keramik Handmade",
-   "category": "Other",
+   "category": "",
    "condition": "Good",
    "notes": "",
+   "attrs": [],
    "price": 15000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/45b4d441-d5d3-4b34-83eb-c50ad07bd161.jpg?v=6bb26244"
+    "img/45b4d441-d5d3-4b34-83eb-c50ad07bd161.jpg?v=0893576e"
    ]
   },
   {
    "id": "f5e1ab4d-216f-463e-b2e2-9f4de5eaec36",
    "name": "Botol Minum Nuby 270ml",
-   "category": "Baby",
+   "category": "",
    "condition": "Good",
    "notes": "",
+   "attrs": [],
    "price": 30000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/f5e1ab4d-216f-463e-b2e2-9f4de5eaec36.jpg?v=92783aed"
+    "img/f5e1ab4d-216f-463e-b2e2-9f4de5eaec36.jpg?v=7c3be04c"
    ]
   },
   {
    "id": "43ea2ac7-6272-4eed-977d-7d937f029ed3",
    "name": "Si Pemburu Monster (Haru Kids)",
-   "category": "Books",
+   "category": "",
    "condition": "Good",
    "notes": "",
+   "attrs": [],
    "price": 60000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/43ea2ac7-6272-4eed-977d-7d937f029ed3.jpg?v=109d4216"
+    "img/43ea2ac7-6272-4eed-977d-7d937f029ed3.jpg?v=b8222744",
+    "img/43ea2ac7-6272-4eed-977d-7d937f029ed3~2.jpg?v=54cced07",
+    "img/43ea2ac7-6272-4eed-977d-7d937f029ed3~3.jpg?v=d6e483d5"
    ]
   },
   {
    "id": "5c096471-02e0-4539-9bdc-d4ef5a6a92de",
    "name": "10, 9, 8... Owls Up Late!",
-   "category": "Books",
+   "category": "",
    "condition": "New",
    "notes": "",
-   "price": 40000,
+   "attrs": [],
+   "price": 35000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/5c096471-02e0-4539-9bdc-d4ef5a6a92de.jpg?v=c8809cdd"
+    "img/5c096471-02e0-4539-9bdc-d4ef5a6a92de.jpg?v=6b37ff9d",
+    "img/5c096471-02e0-4539-9bdc-d4ef5a6a92de~2.jpg?v=d6dca8ce",
+    "img/5c096471-02e0-4539-9bdc-d4ef5a6a92de~3.jpg?v=7596638d"
    ]
   },
   {
    "id": "fa63f040-9b41-46ce-8373-2aa063217e64",
    "name": "Rumah Kucing - Yen Chih-Hao (Haru Kids)",
-   "category": "Books",
+   "category": "",
    "condition": "Fair",
-   "notes": "Bottom corner damaged",
+   "notes": "",
+   "attrs": [],
    "price": 60000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/fa63f040-9b41-46ce-8373-2aa063217e64.jpg?v=95b95200"
+    "img/fa63f040-9b41-46ce-8373-2aa063217e64.jpg?v=64b0d072",
+    "img/fa63f040-9b41-46ce-8373-2aa063217e64~2.jpg?v=2add4c51",
+    "img/fa63f040-9b41-46ce-8373-2aa063217e64~3.jpg?v=aa41fb81"
+   ]
+  },
+  {
+   "id": "34e19652-acb3-453c-a594-1d02aef8c4e1",
+   "name": "Comic Strip Science: Earth and Space",
+   "category": "",
+   "condition": "Good",
+   "notes": "",
+   "attrs": [],
+   "price": 60000,
+   "sold": false,
+   "shop": true,
+   "photos": [
+    "img/34e19652-acb3-453c-a594-1d02aef8c4e1.jpg?v=e8588fc7",
+    "img/34e19652-acb3-453c-a594-1d02aef8c4e1~2.jpg?v=16c2c374",
+    "img/34e19652-acb3-453c-a594-1d02aef8c4e1~3.jpg?v=6ef37582",
+    "img/34e19652-acb3-453c-a594-1d02aef8c4e1~4.jpg?v=e53f293a"
+   ]
+  },
+  {
+   "id": "aa189308-e018-4bb2-bee2-f0983e16a607",
+   "name": "A Place Called Perfect - Helena Duggan (Bahasa Indonesia)",
+   "category": "",
+   "condition": "Good",
+   "notes": "",
+   "attrs": [],
+   "price": 50000,
+   "sold": false,
+   "shop": true,
+   "photos": [
+    "img/aa189308-e018-4bb2-bee2-f0983e16a607.jpg?v=95d636c5"
+   ]
+  },
+  {
+   "id": "872086a4-7db7-4169-a03c-f6ea411825e1",
+   "name": "25 Nabi & Rasul (Baby Stories Book)",
+   "category": "",
+   "condition": "Fair",
+   "notes": "",
+   "attrs": [],
+   "price": 50000,
+   "sold": false,
+   "shop": true,
+   "photos": [
+    "img/872086a4-7db7-4169-a03c-f6ea411825e1.jpg?v=c7fcd05b",
+    "img/872086a4-7db7-4169-a03c-f6ea411825e1~2.jpg?v=8f78c5ad",
+    "img/872086a4-7db7-4169-a03c-f6ea411825e1~3.jpg?v=84ec1cc5",
+    "img/872086a4-7db7-4169-a03c-f6ea411825e1~4.jpg?v=a733678b"
    ]
   },
   {
    "id": "8e1cde61-c9fe-40ed-9941-d2b46be6f76d",
    "name": "When Daddy Works from Home - Paul Schofield",
-   "category": "Books",
+   "category": "",
    "condition": "Fair",
-   "notes": "Worn spine",
+   "notes": "",
+   "attrs": [],
    "price": 80000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/8e1cde61-c9fe-40ed-9941-d2b46be6f76d.jpg?v=0c8a528d"
+    "img/8e1cde61-c9fe-40ed-9941-d2b46be6f76d.jpg?v=97bfc572",
+    "img/8e1cde61-c9fe-40ed-9941-d2b46be6f76d~2.jpg?v=e595df2c",
+    "img/8e1cde61-c9fe-40ed-9941-d2b46be6f76d~3.jpg?v=8673701b",
+    "img/8e1cde61-c9fe-40ed-9941-d2b46be6f76d~4.jpg?v=023054e6"
+   ]
+  },
+  {
+   "id": "9a69e154-9f81-4058-aff6-b65504b04429",
+   "name": "The Queen Elizabeth Family - Enid Blyton",
+   "category": "",
+   "condition": "New",
+   "notes": "",
+   "attrs": [],
+   "price": 20000,
+   "sold": false,
+   "shop": true,
+   "photos": [
+    "img/9a69e154-9f81-4058-aff6-b65504b04429.jpg?v=08ad59a4"
+   ]
+  },
+  {
+   "id": "459e8168-991a-47d7-8d90-916f94959e97",
+   "name": "Alternate - Kato Shigeaki",
+   "category": "",
+   "condition": "Fair",
+   "notes": "",
+   "attrs": [],
+   "price": 70000,
+   "sold": false,
+   "shop": true,
+   "photos": [
+    "img/459e8168-991a-47d7-8d90-916f94959e97.jpg?v=f8207f66",
+    "img/459e8168-991a-47d7-8d90-916f94959e97~2.jpg?v=eafa5681",
+    "img/459e8168-991a-47d7-8d90-916f94959e97~3.jpg?v=7a89d136",
+    "img/459e8168-991a-47d7-8d90-916f94959e97~4.jpg?v=21095200"
    ]
   },
   {
    "id": "f53145f6-a768-460a-8447-5bac0797f33e",
    "name": "Zenitendo 1 - Reiko Hiroshima",
-   "category": "Books",
+   "category": "",
    "condition": "Good",
    "notes": "",
+   "attrs": [],
    "price": 30000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/f53145f6-a768-460a-8447-5bac0797f33e.jpg?v=055a4bf1"
+    "img/f53145f6-a768-460a-8447-5bac0797f33e.jpg?v=f365c4df",
+    "img/f53145f6-a768-460a-8447-5bac0797f33e~2.jpg?v=dbf16645",
+    "img/f53145f6-a768-460a-8447-5bac0797f33e~3.jpg?v=d4ed128b",
+    "img/f53145f6-a768-460a-8447-5bac0797f33e~4.jpg?v=54ff0cac",
+    "img/f53145f6-a768-460a-8447-5bac0797f33e~5.jpg?v=6d126a9c",
+    "img/f53145f6-a768-460a-8447-5bac0797f33e~6.jpg?v=9cf81c84"
    ]
   },
   {
    "id": "f499b9c4-cc35-485b-b757-733e4870b32d",
    "name": "Zenitendo 2 - Reiko Hiroshima",
-   "category": "Books",
+   "category": "",
    "condition": "Good",
    "notes": "",
+   "attrs": [],
    "price": 30000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/f499b9c4-cc35-485b-b757-733e4870b32d.jpg?v=b6fc3250"
+    "img/f499b9c4-cc35-485b-b757-733e4870b32d.jpg?v=1c55f85b",
+    "img/f499b9c4-cc35-485b-b757-733e4870b32d~2.jpg?v=dbf16645",
+    "img/f499b9c4-cc35-485b-b757-733e4870b32d~3.jpg?v=d4ed128b",
+    "img/f499b9c4-cc35-485b-b757-733e4870b32d~4.jpg?v=54ff0cac",
+    "img/f499b9c4-cc35-485b-b757-733e4870b32d~5.jpg?v=6d126a9c",
+    "img/f499b9c4-cc35-485b-b757-733e4870b32d~6.jpg?v=9cf81c84"
    ]
   },
   {
    "id": "da299bae-d835-4e9d-ae23-3b17e249af97",
    "name": "Zenitendo 3 - Reiko Hiroshima",
-   "category": "Books",
+   "category": "",
    "condition": "Good",
    "notes": "",
+   "attrs": [],
    "price": 30000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/da299bae-d835-4e9d-ae23-3b17e249af97.jpg?v=193cefe5"
+    "img/da299bae-d835-4e9d-ae23-3b17e249af97.jpg?v=9d52e953",
+    "img/da299bae-d835-4e9d-ae23-3b17e249af97~2.jpg?v=dbf16645",
+    "img/da299bae-d835-4e9d-ae23-3b17e249af97~3.jpg?v=d4ed128b",
+    "img/da299bae-d835-4e9d-ae23-3b17e249af97~4.jpg?v=54ff0cac",
+    "img/da299bae-d835-4e9d-ae23-3b17e249af97~5.jpg?v=6d126a9c",
+    "img/da299bae-d835-4e9d-ae23-3b17e249af97~6.jpg?v=9cf81c84"
    ]
   },
   {
    "id": "4d6acf35-2ed1-4759-9a44-16cf39d45055",
    "name": "Zenitendo 4 - Reiko Hiroshima",
-   "category": "Books",
+   "category": "",
    "condition": "Good",
    "notes": "",
+   "attrs": [],
    "price": 30000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/4d6acf35-2ed1-4759-9a44-16cf39d45055.jpg?v=5d1f82b9"
+    "img/4d6acf35-2ed1-4759-9a44-16cf39d45055.jpg?v=1e0cf814",
+    "img/4d6acf35-2ed1-4759-9a44-16cf39d45055~2.jpg?v=26c70f02",
+    "img/4d6acf35-2ed1-4759-9a44-16cf39d45055~3.jpg?v=ade9c612",
+    "img/4d6acf35-2ed1-4759-9a44-16cf39d45055~4.jpg?v=dbf16645",
+    "img/4d6acf35-2ed1-4759-9a44-16cf39d45055~5.jpg?v=d4ed128b",
+    "img/4d6acf35-2ed1-4759-9a44-16cf39d45055~6.jpg?v=54ff0cac",
+    "img/4d6acf35-2ed1-4759-9a44-16cf39d45055~7.jpg?v=6d126a9c",
+    "img/4d6acf35-2ed1-4759-9a44-16cf39d45055~8.jpg?v=9cf81c84"
    ]
   },
   {
    "id": "852e2f57-4e85-479e-9ab2-776bc0de88aa",
    "name": "Zenitendo 5 - Reiko Hiroshima",
-   "category": "Books",
+   "category": "",
    "condition": "Good",
    "notes": "",
+   "attrs": [],
    "price": 30000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/852e2f57-4e85-479e-9ab2-776bc0de88aa.jpg?v=a064b255"
+    "img/852e2f57-4e85-479e-9ab2-776bc0de88aa.jpg?v=7b25ada5",
+    "img/852e2f57-4e85-479e-9ab2-776bc0de88aa~2.jpg?v=8746163e",
+    "img/852e2f57-4e85-479e-9ab2-776bc0de88aa~3.jpg?v=dbf16645",
+    "img/852e2f57-4e85-479e-9ab2-776bc0de88aa~4.jpg?v=d4ed128b",
+    "img/852e2f57-4e85-479e-9ab2-776bc0de88aa~5.jpg?v=54ff0cac",
+    "img/852e2f57-4e85-479e-9ab2-776bc0de88aa~6.jpg?v=6d126a9c",
+    "img/852e2f57-4e85-479e-9ab2-776bc0de88aa~7.jpg?v=9cf81c84"
    ]
   },
   {
    "id": "150ac65c-6ffd-4dea-8934-2c992a60199c",
    "name": "Zenitendo 6 - Reiko Hiroshima",
-   "category": "Books",
+   "category": "",
    "condition": "Good",
    "notes": "",
+   "attrs": [],
    "price": 30000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/150ac65c-6ffd-4dea-8934-2c992a60199c.jpg?v=e01df035"
+    "img/150ac65c-6ffd-4dea-8934-2c992a60199c.jpg?v=4a0c86b2",
+    "img/150ac65c-6ffd-4dea-8934-2c992a60199c~2.jpg?v=add9b51b",
+    "img/150ac65c-6ffd-4dea-8934-2c992a60199c~3.jpg?v=dbf16645",
+    "img/150ac65c-6ffd-4dea-8934-2c992a60199c~4.jpg?v=d4ed128b",
+    "img/150ac65c-6ffd-4dea-8934-2c992a60199c~5.jpg?v=54ff0cac",
+    "img/150ac65c-6ffd-4dea-8934-2c992a60199c~6.jpg?v=6d126a9c",
+    "img/150ac65c-6ffd-4dea-8934-2c992a60199c~7.jpg?v=9cf81c84"
    ]
   },
   {
    "id": "1351a525-35a3-4464-8b2d-c04aedc00645",
    "name": "The Alpha Girl's Guide - Henry Manampiring",
-   "category": "Books",
+   "category": "",
    "condition": "Fair",
-   "notes": "Yellowed pages",
+   "notes": "",
+   "attrs": [],
    "price": 20000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/1351a525-35a3-4464-8b2d-c04aedc00645.jpg?v=3da0e3e2"
+    "img/1351a525-35a3-4464-8b2d-c04aedc00645.jpg?v=249fbe23",
+    "img/1351a525-35a3-4464-8b2d-c04aedc00645~2.jpg?v=c645c5fb",
+    "img/1351a525-35a3-4464-8b2d-c04aedc00645~3.jpg?v=dad2ad76",
+    "img/1351a525-35a3-4464-8b2d-c04aedc00645~4.jpg?v=1ddd2690"
    ]
   },
   {
    "id": "e9129c46-c3e2-4de8-b24f-08e28678a281",
    "name": "Calm - Fearne Cotton",
-   "category": "Books",
+   "category": "",
    "condition": "Fair",
-   "notes": "Yellowed page edges",
+   "notes": "",
+   "attrs": [],
    "price": 50000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/e9129c46-c3e2-4de8-b24f-08e28678a281.jpg?v=fa4b4521"
+    "img/e9129c46-c3e2-4de8-b24f-08e28678a281.jpg?v=9da560ff",
+    "img/e9129c46-c3e2-4de8-b24f-08e28678a281~2.jpg?v=ad4bf4a0",
+    "img/e9129c46-c3e2-4de8-b24f-08e28678a281~3.jpg?v=c00807da",
+    "img/e9129c46-c3e2-4de8-b24f-08e28678a281~4.jpg?v=e6e210b9",
+    "img/e9129c46-c3e2-4de8-b24f-08e28678a281~5.jpg?v=9d2ff126"
    ]
   },
   {
    "id": "c4e8ad94-e466-4dbf-828c-62135bf5dae7",
    "name": "What's That Sound? Instruments (sound book)",
-   "category": "Books",
+   "category": "",
    "condition": "Fair",
-   "notes": "Sound not working",
+   "notes": "",
+   "attrs": [],
    "price": 20000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/c4e8ad94-e466-4dbf-828c-62135bf5dae7.jpg?v=63b87a56"
+    "img/c4e8ad94-e466-4dbf-828c-62135bf5dae7.jpg?v=37740d30"
    ]
   },
   {
    "id": "a142dea7-2d27-46e6-b5ab-ff2bf0f9a688",
    "name": "How to Be a Productivity Ninja - Graham Allcott",
-   "category": "Books",
+   "category": "",
    "condition": "New",
    "notes": "",
+   "attrs": [],
    "price": 70000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/a142dea7-2d27-46e6-b5ab-ff2bf0f9a688.jpg?v=ca00eea1"
+    "img/a142dea7-2d27-46e6-b5ab-ff2bf0f9a688.jpg?v=c88445bc",
+    "img/a142dea7-2d27-46e6-b5ab-ff2bf0f9a688~2.jpg?v=7e8cf053",
+    "img/a142dea7-2d27-46e6-b5ab-ff2bf0f9a688~3.jpg?v=04b798ac",
+    "img/a142dea7-2d27-46e6-b5ab-ff2bf0f9a688~4.jpg?v=a6260811"
    ]
   },
   {
    "id": "35615a03-8cfc-41ec-8933-27ebc061b720",
    "name": "How to Be a Study Ninja - Graham Allcott",
-   "category": "Books",
+   "category": "",
    "condition": "New",
    "notes": "",
+   "attrs": [],
    "price": 70000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/35615a03-8cfc-41ec-8933-27ebc061b720.jpg?v=133cb682"
+    "img/35615a03-8cfc-41ec-8933-27ebc061b720.jpg?v=976732e3",
+    "img/35615a03-8cfc-41ec-8933-27ebc061b720~2.jpg?v=9a238244",
+    "img/35615a03-8cfc-41ec-8933-27ebc061b720~3.jpg?v=9e9a144a",
+    "img/35615a03-8cfc-41ec-8933-27ebc061b720~4.jpg?v=de66dd7a"
    ]
   },
   {
    "id": "be000bbd-b887-482f-ae86-cbf5209d9741",
    "name": "The Brink of Being - Julia Bueno",
-   "category": "Books",
+   "category": "",
    "condition": "New",
    "notes": "",
+   "attrs": [],
    "price": 70000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/be000bbd-b887-482f-ae86-cbf5209d9741.jpg?v=ad587a99"
+    "img/be000bbd-b887-482f-ae86-cbf5209d9741.jpg?v=b70ea1fd",
+    "img/be000bbd-b887-482f-ae86-cbf5209d9741~2.jpg?v=c5069b47",
+    "img/be000bbd-b887-482f-ae86-cbf5209d9741~3.jpg?v=532da774",
+    "img/be000bbd-b887-482f-ae86-cbf5209d9741~4.jpg?v=03d225db"
    ]
   },
   {
    "id": "06a0864b-b815-4761-80c4-fced008f87ba",
    "name": "Flat Shoes Serlium Beige",
-   "category": "Clothes",
+   "category": "",
    "condition": "Good",
-   "notes": "Size 40",
+   "notes": "",
+   "attrs": [],
    "price": 100000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/06a0864b-b815-4761-80c4-fced008f87ba.jpg?v=6e0e9acc"
+    "img/06a0864b-b815-4761-80c4-fced008f87ba.jpg?v=2a00b769"
    ]
   },
   {
    "id": "f6bbdce1-49e6-48b7-909c-7915a834a889",
    "name": "Tunik Renda Beige Kalasiris",
-   "category": "Clothes",
+   "category": "",
    "condition": "Good",
-   "notes": "Size XXXL",
+   "notes": "",
+   "attrs": [
+    [
+     "Size",
+     "XXXL"
+    ],
+    [
+     "Brand",
+     "Kalasiris"
+    ]
+   ],
    "price": 80000,
    "sold": false,
+   "shop": true,
    "photos": [
-    "img/f6bbdce1-49e6-48b7-909c-7915a834a889.jpg?v=ec19d833"
+    "img/f6bbdce1-49e6-48b7-909c-7915a834a889.jpg?v=1a6a6915",
+    "img/f6bbdce1-49e6-48b7-909c-7915a834a889~2.jpg?v=c9e5a66d",
+    "img/f6bbdce1-49e6-48b7-909c-7915a834a889~3.jpg?v=02e679b1",
+    "img/f6bbdce1-49e6-48b7-909c-7915a834a889~4.jpg?v=f34ac88b"
+   ]
+  },
+  {
+   "id": "4ceb0ba0-5e66-41fa-91c4-1ad20b052282",
+   "name": "Sandal Kolam Renang",
+   "category": "",
+   "condition": "Good",
+   "notes": "",
+   "attrs": [
+    [
+     "Brand",
+     "Decathlon"
+    ],
+    [
+     "Size",
+     "25/26"
+    ],
+    [
+     "Color",
+     "Green"
+    ]
+   ],
+   "price": 50000,
+   "sold": false,
+   "shop": true,
+   "photos": [
+    "img/4ceb0ba0-5e66-41fa-91c4-1ad20b052282.jpg?v=a2979ab1"
+   ]
+  },
+  {
+   "id": "87eb7168-b1ab-4953-b310-664454ec4780",
+   "name": "Nike Swoosh 1",
+   "category": "",
+   "condition": "Good",
+   "notes": "",
+   "attrs": [
+    [
+     "Brand",
+     "Nike"
+    ],
+    [
+     "Model",
+     "Swoosh 1"
+    ],
+    [
+     "Color",
+     "Navy"
+    ],
+    [
+     "Size",
+     "4C"
+    ]
+   ],
+   "price": 250000,
+   "sold": false,
+   "shop": true,
+   "photos": [
+    "img/87eb7168-b1ab-4953-b310-664454ec4780.jpg?v=40c12eed"
+   ]
+  },
+  {
+   "id": "021cd364-a0f8-49e2-b82b-a8398f2136c1",
+   "name": "Tas selempang kecil",
+   "category": "",
+   "condition": "Good",
+   "notes": "",
+   "attrs": [
+    [
+     "Brand",
+     "Jims Honey"
+    ],
+    [
+     "Color",
+     "White Caramel"
+    ]
+   ],
+   "price": 60000,
+   "sold": false,
+   "shop": true,
+   "photos": [
+    "img/021cd364-a0f8-49e2-b82b-a8398f2136c1.jpg?v=8e3acaef",
+    "img/021cd364-a0f8-49e2-b82b-a8398f2136c1~2.jpg?v=e8761476"
    ]
   }
  ]

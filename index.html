@@ -5,15 +5,15 @@
 <!-- The public preloved shop. Published by the Shelfiehaus app ("Publish shop") to a PUBLIC repo, together with
      shop.js, catalog.json and the item photos. It only ever holds items chosen for sale: no locations, no private data.
      Scripts only from this site; the only data it reads is catalog.json next to it. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
 <title>rak kedua</title>
-<meta name="description" content="21 barang preloved. Pilih, masukkan keranjang, pesan lewat WhatsApp.">
+<meta name="description" content="29 barang preloved. Pilih, masukkan keranjang, pesan lewat WhatsApp.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="rak kedua">
-<meta property="og:description" content="21 barang preloved. Pilih, masukkan keranjang, pesan lewat WhatsApp.">
-<meta property="og:image" content="https://juwitaw.github.io/rak-kedua/img/851055a0-d583-4557-aa7a-0ecf97bf0edf.jpg?v=5187c7a5">
+<meta property="og:description" content="29 barang preloved. Pilih, masukkan keranjang, pesan lewat WhatsApp.">
+<meta property="og:image" content="https://juwitaw.github.io/rak-kedua/img/851055a0-d583-4557-aa7a-0ecf97bf0edf.jpg?v=ac899114">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:,">
 <style>
@@ -41,6 +41,7 @@ header .wrap { display: flex; align-items: center; gap: 12px; height: 58px; }
 .cart-btn { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 600; }
 .cart-btn .n { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--lime); color: var(--ink); font-size: 11px; font-weight: 700; display: inline-grid; place-items: center; }
 .cart-btn .n[hidden] { display: none; }
+.cart-btn[hidden] { display: none; }
 
 /* hero: the shop name, very large, over a mosaic of the item photos */
 .hero { position: relative; height: clamp(190px, 30vw, 330px); overflow: hidden; background: #2a2d33; }
@@ -217,12 +218,17 @@ dialog::backdrop { background: rgb(12 14 18 / .55); }
 footer { color: var(--muted); font-size: 12px; text-align: center; padding: 28px 16px 110px; }
 .toast { position: fixed; left: 50%; bottom: 96px; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 999px; font-size: 13px; z-index: 30; pointer-events: none; opacity: 0; transition: opacity .2s; }
 .toast.on { opacity: 1; }
+.attrs { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 16px; margin: 4px 0; font-size: 13px; }
+.attrs div { display: contents; }
+.attrs dt { color: var(--muted); }
+.attrs dd { margin: 0; color: var(--text-2); overflow-wrap: anywhere; }
+.preview-bar { position: sticky; top: 0; z-index: 50; background: #b45309; color: #fff; text-align: center; font-size: 12px; font-weight: 600; letter-spacing: .06em; padding: 6px 12px; }
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <div class="brand"><span class="logo" id="logo" aria-hidden="true">P</span><h1 id="title">Preloved<small id="subtitle"></small></h1></div>
-  <button class="cart-btn" id="cartBtn" aria-label="Keranjang"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a1.5 1.5 0 0 0 1.5 1.1h8.8a1.5 1.5 0 0 0 1.5-1.2L21 7H6"/></svg>Keranjang <span class="n" id="cartN" hidden>0</span></button>
+  <button class="cart-btn" id="cartBtn" aria-label="Keranjang"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a1.5 1.5 0 0 0 1.5 1.1h8.8a1.5 1.5 0 0 0 1.5-1.2L21 7H6"/></svg><span id="cartLbl">Keranjang</span> <span class="n" id="cartN" hidden>0</span></button>
 </div></header>
 <section class="hero" aria-hidden="true"><div class="mosaic" id="mosaic"></div><div class="word" id="heroWord">Preloved</div></section>
 <main class="wrap">
