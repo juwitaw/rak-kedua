@@ -3,7 +3,7 @@
  "whatsapp": "6285692007718",
  "currency": "IDR",
  "lang": "id",
- "updated_at": "2026-12-20T07:08:12.507Z",
+ "updated_at": "2026-12-26T02:41:55.629Z",
  "catalogs": [
   {
    "slug": "rak-kedua",
@@ -66,7 +66,8 @@
     "298899ea-a928-4ffa-8157-87d1832b50ae",
     "aaa6d59b-d0f8-4537-ba54-43ba70fce653",
     "4ef785c8-26fc-4218-99a9-f21a6f243b62",
-    "8ac869e3-c25c-4dc3-9e3d-15a893376bae"
+    "8ac869e3-c25c-4dc3-9e3d-15a893376bae",
+    "b14ec126-dabb-4028-8a2b-c93a7e0ef86c"
    ]
   }
  ],
@@ -665,6 +666,20 @@
    "shop": false,
    "photos": [
     "img/8ac869e3-c25c-4dc3-9e3d-15a893376bae.jpg?v=e754ae0b"
+   ]
+  },
+  {
+   "id": "b14ec126-dabb-4028-8a2b-c93a7e0ef86c",
+   "name": "Meja tamu",
+   "category": "Furniture",
+   "condition": "Fair",
+   "notes": "",
+   "attrs": [],
+   "price": 0,
+   "sold": false,
+   "shop": false,
+   "photos": [
+    "img/b14ec126-dabb-4028-8a2b-c93a7e0ef86c.jpg?v=e754ae0b"
    ]
   }
  ]
