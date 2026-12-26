@@ -3,7 +3,7 @@
  "whatsapp": "6285692007718",
  "currency": "IDR",
  "lang": "id",
- "updated_at": "2026-12-26T02:41:55.629Z",
+ "updated_at": "2026-12-26T02:43:09.044Z",
  "catalogs": [
   {
    "slug": "rak-kedua",
@@ -67,6 +67,10 @@
     "aaa6d59b-d0f8-4537-ba54-43ba70fce653",
     "4ef785c8-26fc-4218-99a9-f21a6f243b62",
     "8ac869e3-c25c-4dc3-9e3d-15a893376bae",
+    "c5b4b52f-9d92-4312-acc0-2f2f20064682",
+    "0b6483b8-ae9d-4750-a2fc-f77453b530b2",
+    "9d52fb80-a566-4d6b-8fbb-210267dfd9ef",
+    "2be71515-a61f-4ca2-be59-8652f3f4a2e6",
     "b14ec126-dabb-4028-8a2b-c93a7e0ef86c"
    ]
   }
@@ -666,6 +670,63 @@
    "shop": false,
    "photos": [
     "img/8ac869e3-c25c-4dc3-9e3d-15a893376bae.jpg?v=e754ae0b"
+   ]
+  },
+  {
+   "id": "c5b4b52f-9d92-4312-acc0-2f2f20064682",
+   "name": "Sampah kaca",
+   "category": "Other",
+   "condition": "Broken",
+   "notes": "",
+   "attrs": [],
+   "price": 0,
+   "sold": false,
+   "shop": false,
+   "photos": [
+    "img/c5b4b52f-9d92-4312-acc0-2f2f20064682.jpg?v=36084b2f"
+   ]
+  },
+  {
+   "id": "0b6483b8-ae9d-4750-a2fc-f77453b530b2",
+   "name": "Bekas tempat kucing",
+   "category": "Other",
+   "condition": "Broken",
+   "notes": "",
+   "attrs": [],
+   "price": 0,
+   "sold": false,
+   "shop": false,
+   "photos": [
+    "img/0b6483b8-ae9d-4750-a2fc-f77453b530b2.jpg?v=0097de4c",
+    "img/0b6483b8-ae9d-4750-a2fc-f77453b530b2~2.jpg?v=9dd016b7"
+   ]
+  },
+  {
+   "id": "9d52fb80-a566-4d6b-8fbb-210267dfd9ef",
+   "name": "Tempat handuk",
+   "category": "Other",
+   "condition": "Broken",
+   "notes": "",
+   "attrs": [],
+   "price": 0,
+   "sold": false,
+   "shop": false,
+   "photos": [
+    "img/9d52fb80-a566-4d6b-8fbb-210267dfd9ef.jpg?v=7edea399"
+   ]
+  },
+  {
+   "id": "2be71515-a61f-4ca2-be59-8652f3f4a2e6",
+   "name": "Gorden roman shade",
+   "category": "Other",
+   "condition": "Broken",
+   "notes": "",
+   "attrs": [],
+   "price": 0,
+   "sold": false,
+   "shop": false,
+   "photos": [
+    "img/2be71515-a61f-4ca2-be59-8652f3f4a2e6.jpg?v=b0f48ff3"
    ]
   },
   {
