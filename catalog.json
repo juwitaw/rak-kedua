@@ -3,7 +3,7 @@
  "whatsapp": "6285692007718",
  "currency": "IDR",
  "lang": "id",
- "updated_at": "2027-01-01T01:30:44.103Z",
+ "updated_at": "2027-01-01T01:37:00.998Z",
  "catalogs": [
   {
    "slug": "rak-kedua",
@@ -79,7 +79,7 @@
    "shop": false,
    "lang": "id",
    "show": {
-    "price": true,
+    "price": false,
     "condition": true,
     "category": true,
     "notes": true,
@@ -640,7 +640,7 @@
    "id": "298899ea-a928-4ffa-8157-87d1832b50ae",
    "name": "Kursi Kerja Informa",
    "category": "Furniture",
-   "condition": "Broken",
+   "condition": "Fair",
    "notes": "",
    "attrs": [],
    "price": 0,
@@ -728,7 +728,7 @@
    "id": "9d52fb80-a566-4d6b-8fbb-210267dfd9ef",
    "name": "Tempat handuk",
    "category": "Furniture",
-   "condition": "Broken",
+   "condition": "Fair",
    "notes": "Minus: karatan",
    "attrs": [],
    "price": 0,
