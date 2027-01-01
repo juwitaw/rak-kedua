@@ -3,7 +3,7 @@
  "whatsapp": "6285692007718",
  "currency": "IDR",
  "lang": "id",
- "updated_at": "2027-01-01T01:28:24.764Z",
+ "updated_at": "2027-01-01T01:30:44.103Z",
  "catalogs": [
   {
    "slug": "rak-kedua",
@@ -727,9 +727,9 @@
   {
    "id": "9d52fb80-a566-4d6b-8fbb-210267dfd9ef",
    "name": "Tempat handuk",
-   "category": "Other",
+   "category": "Furniture",
    "condition": "Broken",
-   "notes": "",
+   "notes": "Minus: karatan",
    "attrs": [],
    "price": 0,
    "sold": false,
