@@ -14,6 +14,7 @@ const ICON = {
   camera: '<svg class="i" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h2l2-2h6l2 2h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.5"/></svg>',
   chat: '<svg class="i" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg>',
   left: '<svg class="i" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>',
+  expand: '<svg class="i" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>',
   right: '<svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
   box: '<svg class="i" viewBox="0 0 24 24"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></svg>',
   tag: '<svg class="i" viewBox="0 0 24 24"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>',
@@ -32,7 +33,7 @@ const I18N = {
     noMatch: "Tidak ada barang yang cocok.", emptyCat: "Belum ada barang di katalog ini.", loading: "Memuat katalog…", loadFail: "Katalog belum bisa dimuat. Coba muat ulang halaman ini sebentar lagi.",
     inCartN: n => `${n} barang di keranjang`, cart: "Keranjang", addShort: "Keranjang", inCartShort: "Di keranjang", buy: "Beli", soldBadge: "Terjual", newBadge: "Baru", soldOut: "Sudah terjual",
     condRow: c => `Kondisi ${c}`, view: n => `Lihat ${n}`, addedToast: "Masuk keranjang", removedToast: "Dihapus dari keranjang",
-    close: "Tutup", photo: n => `Foto ${n}`, more: "+ Baca selengkapnya", less: "− Tutup", condLabel: "Kondisi", inCartLong: "Sudah di keranjang · hapus", addLong: "Masukkan keranjang", ask: "Tanya via WhatsApp",
+    close: "Tutup", photo: n => `Foto ${n}`, zoom: "Perbesar foto", prev: "Foto sebelumnya", next: "Foto berikutnya", more: "+ Baca selengkapnya", less: "− Tutup", condLabel: "Kondisi", inCartLong: "Sudah di keranjang · hapus", addLong: "Masukkan keranjang", ask: "Tanya via WhatsApp",
     perkPhotos: n => `Foto asli barang${n > 1 ? ` (${n})` : ""}`, perkWa: "Pesan lewat WhatsApp", perkPay: "Bayar & kirim diatur via chat",
     accCond: "Kondisi barang", seePhotos: " Lihat semua foto untuk detail kondisinya.", accHow: "Cara pesan",
     howText: "Masukkan barang ke keranjang, buka keranjang, lalu tekan <b>Pesan via WhatsApp</b>. Pesanan terkirim sebagai pesan ke penjual, yang akan membalas untuk memastikan barang masih tersedia.",
@@ -53,7 +54,7 @@ const I18N = {
     noMatch: "No items match.", emptyCat: "No items in this catalog yet.", loading: "Loading catalog…", loadFail: "The catalog can't be loaded right now. Please try again in a moment.",
     inCartN: n => `${n} item${n === 1 ? "" : "s"} in cart`, cart: "Cart", addShort: "Add", inCartShort: "In cart", buy: "Buy", soldBadge: "Sold", newBadge: "New", soldOut: "Sold out",
     condRow: c => `Condition: ${c}`, view: n => `View ${n}`, addedToast: "Added to cart", removedToast: "Removed from cart",
-    close: "Close", photo: n => `Photo ${n}`, more: "+ Read more", less: "− Show less", condLabel: "Condition", inCartLong: "In cart · remove", addLong: "Add to cart", ask: "Ask on WhatsApp",
+    close: "Close", photo: n => `Photo ${n}`, zoom: "Enlarge photo", prev: "Previous photo", next: "Next photo", more: "+ Read more", less: "− Show less", condLabel: "Condition", inCartLong: "In cart · remove", addLong: "Add to cart", ask: "Ask on WhatsApp",
     perkPhotos: n => `Real photos${n > 1 ? ` (${n})` : ""}`, perkWa: "Order on WhatsApp", perkPay: "Payment & delivery arranged in chat",
     accCond: "Item condition", seePhotos: " See all the photos for details.", accHow: "How to order",
     howText: "Add items to the cart, open the cart, then tap <b>Order on WhatsApp</b>. Your order is sent as a message to the seller, who will reply to confirm the items are still available.",
@@ -68,7 +69,7 @@ const I18N = {
 };
 
 let C = null;                                  /* the catalog */
-const ui = { q: "", cat: "", sub: "", page: 1, locked: false, shown: null, photo: 0, more: false };
+const ui = { q: "", cat: "", sub: "", page: 1, locked: false, shown: null, photo: 0, more: false, zoomed: false };
 const PER_PAGE = 12;
 let cart = [];                                 /* item ids */
 const preview = /[?&]preview=/.test(location.search);
@@ -187,6 +188,32 @@ function paintHero() {
 
 /* ---------- product detail ---------- */
 function openDetail(id) { ui.shown = id; ui.photo = 0; ui.more = false; paintDetail(); if (!$("#pd").open) $("#pd").showModal(); }
+/* ---------- full-screen photo viewer: arrows, swipe and the arrow keys move between photos; a tap zooms in at that spot ---------- */
+const ZOOM = 2.5;
+function openZoom() { ui.zoomed = false; paintZoom(); if (!$("#zoom").open) $("#zoom").showModal(); }
+function paintZoom() {
+  const i = byId(ui.shown); if (!i || !i.photos.length) return;
+  const n = i.photos.length, k = Math.min(ui.photo, n - 1);
+  $("#zoom").innerHTML = `<div class="zv" id="zv"><img src="${esc(i.photos[k])}" alt="${esc(i.name)}" draggable="false"></div>
+    <button class="z-btn z-x" data-close aria-label="${esc(t("close"))}">${ICON.x}</button>
+    ${n > 1 ? `<button class="z-btn z-prev" data-step="-1" aria-label="${esc(t("prev"))}">${ICON.left}</button>
+    <button class="z-btn z-next" data-step="1" aria-label="${esc(t("next"))}">${ICON.right}</button>
+    <span class="z-count">${k + 1} / ${n}</span>` : ""}`;
+}
+function stepPhoto(d) {
+  const i = byId(ui.shown); if (!i || i.photos.length < 2) return;
+  ui.photo = (ui.photo + d + i.photos.length) % i.photos.length; ui.zoomed = false;
+  paintDetail(); if ($("#zoom").open) paintZoom();
+}
+/* zoom in around the point that was tapped, or back out */
+function toggleZoom(x, y) {
+  const v = $("#zv"), img = v && v.querySelector("img"); if (!img) return;
+  if (ui.zoomed) { ui.zoomed = false; v.classList.remove("on"); img.style.width = ""; return; }
+  const r = img.getBoundingClientRect(), fx = (x - r.left) / r.width, fy = (y - r.top) / r.height;
+  ui.zoomed = true; v.classList.add("on"); img.style.width = Math.round(r.width * ZOOM) + "px";
+  v.scrollLeft = fx * img.offsetWidth - v.clientWidth / 2; v.scrollTop = fy * img.offsetHeight - v.clientHeight / 2;
+}
+
 /* product page, after a classic shop layout: thumbnails beside a big photo, then name, price, description, condition, buttons and details */
 function paintDetail() {
   const i = byId(ui.shown); if (!i) return;
@@ -196,7 +223,8 @@ function paintDetail() {
   <div class="pd">
     <div class="gal ${i.photos.length > 1 ? "has-thumbs" : ""}">
       ${i.photos.length > 1 ? `<div class="thumbs">${i.photos.map((src, n) => `<button data-photo="${n}" aria-pressed="${n === ui.photo}" aria-label="${esc(t("photo", n + 1))}"><img src="${esc(src)}" alt="" loading="lazy"></button>`).join("")}</div>` : ""}
-      <div class="big">${p ? `<img src="${esc(p)}" alt="${esc(i.name)}">` : ""}${i.sold ? `<span class="badge">${esc(t("soldBadge"))}</span>` : ""}</div>
+      ${p ? `<button class="big" data-zoom aria-label="${esc(t("zoom"))}"><img src="${esc(p)}" alt="${esc(i.name)}">${i.sold ? `<span class="badge">${esc(t("soldBadge"))}</span>` : ""}<span class="zoom-hint">${ICON.expand}</span></button>`
+        : `<div class="big">${i.sold ? `<span class="badge">${esc(t("soldBadge"))}</span>` : ""}</div>`}
     </div>
     <div class="info">
       <div class="crumb">${esc(c ? c.name : "Preloved")}${showF("category") && i.category ? ` <span>•</span> ${esc(i.category)}` : ""}</div>
@@ -267,6 +295,8 @@ document.addEventListener("click", e => {
   if (b.dataset.sub !== undefined) { ui.sub = ui.sub === b.dataset.sub ? "" : b.dataset.sub; ui.page = 1; paint(); return; }
   if (b.dataset.page) { ui.page = Number(b.dataset.page); paint(); $(".headbar").scrollIntoView({ behavior: "smooth", block: "start" }); return; }
   if (b.id === "go") { $("#grid").scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+  if (b.hasAttribute("data-zoom")) return openZoom();
+  if (b.dataset.step) return stepPhoto(Number(b.dataset.step));
   if (b.dataset.photo !== undefined) { ui.photo = Number(b.dataset.photo); paintDetail(); return; }
   if (b.hasAttribute("data-more")) { ui.more = !ui.more; paintDetail(); return; }
   if (b.dataset.buy) { const i = byId(b.dataset.buy); if (i) openWhatsApp(orderText([i], "", "")); return; }
@@ -278,6 +308,44 @@ document.addEventListener("click", e => {
     try { localStorage.setItem("preloved-buyer", buyer); } catch (_) {}
     openWhatsApp(orderText(items, buyer, note));
   }
+});
+/* the viewer: a mouse drags a zoomed photo around; a tap (not a drag) zooms; a tap beside the photo closes */
+{
+  const z = $("#zoom"); let down = null;
+  z.addEventListener("pointerdown", e => {
+    const v = e.target.closest("#zv"); if (!v) return;
+    down = { x: e.clientX, y: e.clientY, sl: v.scrollLeft, st: v.scrollTop, moved: false, mouse: e.pointerType === "mouse" };
+  });
+  z.addEventListener("pointermove", e => {
+    if (!down) return;
+    const dx = e.clientX - down.x, dy = e.clientY - down.y;
+    if (Math.abs(dx) + Math.abs(dy) > 6) down.moved = true;
+    if (down.mouse && ui.zoomed && e.buttons) { const v = $("#zv"); v.scrollLeft = down.sl - dx; v.scrollTop = down.st - dy; }
+  });
+  z.addEventListener("pointerup", e => {
+    const d = down; down = null; if (!d || d.moved) return;
+    if (e.target.tagName === "IMG") toggleZoom(e.clientX, e.clientY);
+    else if (e.target.id === "zv" && !ui.zoomed) z.close();
+  });
+  z.addEventListener("pointercancel", () => { down = null; });
+  z.addEventListener("close", () => { ui.zoomed = false; });
+}
+/* a swipe left or right moves to the next or previous photo, on the big photo and in the viewer (not while zoomed in) */
+{
+  let sx = null, sy = 0;
+  document.addEventListener("touchstart", e => {
+    sx = e.touches.length === 1 && e.target.closest(".pd .big, #zv") && !ui.zoomed ? e.touches[0].clientX : null; sy = sx === null ? 0 : e.touches[0].clientY;
+  }, { passive: true });
+  document.addEventListener("touchend", e => {
+    if (sx === null) return;
+    const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > 1.5 * Math.abs(dy)) stepPhoto(dx < 0 ? 1 : -1);
+  }, { passive: true });
+}
+document.addEventListener("keydown", e => {
+  if (!$("#pd").open || (e.key !== "ArrowLeft" && e.key !== "ArrowRight")) return;
+  if (e.target.closest && e.target.closest("input, textarea")) return;
+  e.preventDefault(); stepPhoto(e.key === "ArrowRight" ? 1 : -1);
 });
 /* a click on the dark area around a dialog closes it */
 for (const d of [$("#pd"), $("#cart")]) d.addEventListener("click", e => { if (e.target === d) d.close(); });
