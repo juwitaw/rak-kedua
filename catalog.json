@@ -3,7 +3,7 @@
  "whatsapp": "6285692007718",
  "currency": "IDR",
  "lang": "id",
- "updated_at": "2027-01-01T01:23:27.456Z",
+ "updated_at": "2027-01-01T01:27:24.538Z",
  "catalogs": [
   {
    "slug": "rak-kedua",
@@ -71,6 +71,27 @@
     "0b6483b8-ae9d-4750-a2fc-f77453b530b2",
     "9d52fb80-a566-4d6b-8fbb-210267dfd9ef",
     "2be71515-a61f-4ca2-be59-8652f3f4a2e6"
+   ]
+  },
+  {
+   "slug": "emak-hoarder",
+   "name": "emak.hoarder",
+   "shop": false,
+   "lang": "id",
+   "show": {
+    "price": true,
+    "condition": true,
+    "category": true,
+    "notes": true,
+    "attrs": false
+   },
+   "ids": [
+    "c169fbef-a4ef-42bc-b848-0c2497f828f3",
+    "298899ea-a928-4ffa-8157-87d1832b50ae",
+    "aaa6d59b-d0f8-4537-ba54-43ba70fce653",
+    "4ef785c8-26fc-4218-99a9-f21a6f243b62",
+    "8ac869e3-c25c-4dc3-9e3d-15a893376bae",
+    "9d52fb80-a566-4d6b-8fbb-210267dfd9ef"
    ]
   }
  ],
